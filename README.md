@@ -45,9 +45,10 @@ index.html        # markup + screens (home / quiz / results)
 style.css         # dark, exam-style UI
 app.js            # quiz engine, spaced-repetition, exam simulator
 questions.js      # the question bank
-psStatutesAndRules2024.pdf   # source study material
 netlify.toml      # deploy config
 ```
+
+Questions are sourced from the *Texas Private Security Statutes & Rules (2023–2024 Edition)*, a public DPS publication (not included in this repo).
 
 ## Disclaimer
 
